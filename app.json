@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "PhotoSwipe",
+    "slug": "photo-swiper",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0a0a1a"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.photoswiper.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "PhotoSwipe a besoin d'acceder a vos photos pour les trier.",
+        "NSPhotoLibraryAddUsageDescription": "PhotoSwipe a besoin de pouvoir gerer vos albums photos.",
+        "NSUserTrackingUsageDescription": "Cette autorisation permet d'afficher des publicites pertinentes.",
+        "GADApplicationIdentifier": "ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY",
+        "SKAdNetworkItems": [
+          { "SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork" }
+        ]
+      }
+    },
+    "android": {
+      "package": "com.photoswiper.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#09090b"
+      },
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "ACCESS_MEDIA_LOCATION",
+        "com.google.android.gms.permission.AD_ID"
+      ],
+      "config": {
+        "googleMobileAdsAppId": "ca-app-pub-8695809635721911~3873534778"
+      }
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "PhotoSwipe a besoin d'acceder a vos photos pour les trier.",
+          "savePhotosPermission": "PhotoSwipe a besoin de pouvoir gerer vos photos.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-ads-admob",
+        {
+          "userTrackingPermission": "Cette autorisation permet d'afficher des publicites pertinentes."
+        }
+      ]
+    ]
+  }
+}
